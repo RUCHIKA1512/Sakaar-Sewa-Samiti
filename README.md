@@ -1,16 +1,55 @@
-# React + Vite
+# 🌐 Sakaar Sewa Samiti Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive and user-friendly website developed for Sakaar Sewa Samiti to showcase their services, activities, and social initiatives.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📌 Overview
 
-## React Compiler
+This website is designed to provide information about the organization, its mission, and ongoing initiatives while ensuring a clean and accessible user experience.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Features
+
+- 🏠 Clean and responsive homepage  
+- 📄 Informational sections (About, Services, Contact)  
+- 📱 Mobile-friendly design  
+- 🎨 Improved UI/UX and navigation  
+- ⚡ Fast and lightweight interface  
+
+
+
+## 🛠 Tech Stack
+
+- HTML  
+- CSS  
+- JavaScript  
+- Antigravity (Website Builder)  
+
+
+
+## 🎯Contributions
+
+- Designed and customized website layout  
+- Improved UI/UX for better user experience  
+- Implemented styling changes using HTML/CSS  
+- Worked on responsiveness across devices  
+
+
+
+## 🎥 Demo
+
+👉 [Watch Website Demo](https://drive.google.com/file/d/1hjK8xiYkyqJCzIVRcMQ7vD3-NYMBev3s/view?usp=sharing)
+
+
+## 🚀 Future Improvements
+
+- 🌍 SEO optimization  
+- 📊 Analytics integration  
+- 📩 Contact form enhancements  
+
+
+- GitHub: https://github.com/RUCHIKA1512/
+- LinkedIn: https://www.linkedin.com/in/ruchika-sri15/
+
+
